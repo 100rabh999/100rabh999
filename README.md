@@ -6,7 +6,7 @@ I build production-ready web applications, mobile apps, backend systems, enterpr
 
 I enjoy taking software from an idea to production — requirement analysis, architecture, database design, API development, UI, deployment, and maintenance.
 
-🌐 **Portfolio:** [saurabh-singh-portfolio-03.web.app](https://saurabh-singh-portfolio-03.web.app/  
+🌐🌐 **Portfolio:** [My Portfolio](https://saurabh-singh-portfolio-03.web.app/)
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/saurabh-singh-59b323241/)  
 🐙 **GitHub:** [100rabh999](https://github.com/100rabh999)  
 𝕏 **X:** [@SaurabhSin22546](https://x.com/SaurabhSin22546)
